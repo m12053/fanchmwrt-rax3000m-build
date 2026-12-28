@@ -14,8 +14,6 @@ on:
         description: "rootfs 分区大小(MB)：NAND 版保持 96；eMMC 版可加大"
         required: true
         default: "96"
-  push:
-    branches: [ main, master ]
 
 permissions:
   contents: read
@@ -69,7 +67,7 @@ jobs:
           CONFIG_PACKAGE_kmod-usb2=y
           CONFIG_PACKAGE_kmod-usb-storage=y
           CONFIG_PACKAGE_kmod-nls-utf8=y
-          CONFIG_PACKAAG_kmod-ata-core=y
+          CONFIG_PACKAGE_kmod-ata-core=y
           CONFIG_PACKAGE_ntfs-3g=y
           CONFIG_PACKAGE_luci-app-dockerman=y
           CONFIG_PACKAGE_dockerd=y
